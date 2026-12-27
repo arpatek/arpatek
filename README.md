@@ -51,7 +51,6 @@ PROJECTS
                            and hardware validation via IPMI/Redfish (archived)
        home.arpa           Self-hosted homelab — IaC, monitoring, identity,
                            DNS, VPN, and container orchestration
-       arpa-iac            Ansible-enforced state for the homelab
        arpatek.dev         FastAPI portfolio — ASCII for curl, TUI for browser
        dotfiles            Cross-platform Zsh, tmux, Neovim, Git, SSH
        devkit              Data-driven TUI launcher for homelab ops
